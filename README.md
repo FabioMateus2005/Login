@@ -51,8 +51,5 @@ Contributions are what make the open source community such an amazing place to l
 
 Distributed under the MIT License. See `LICENSE` for more information. (Note: A `LICENSE` file is not included in this project, but you can add one if needed.)
 
-## Contact
 
-Your Name - [mateusfabio82@gmail.com](mailto:mateusfabio82@gmail.com)
-Project Link: [https://github.com/FabioMateus2005/Login](https://github.com/FabioMateus2005/Login) 
 
